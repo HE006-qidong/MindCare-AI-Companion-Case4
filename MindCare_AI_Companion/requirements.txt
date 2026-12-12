@@ -1,0 +1,10 @@
+# 核心运行（lite 模式）：仅需 Python 3.10+，无第三方依赖
+# pip install -r requirements.txt 可跳过；直接 python cli.py 即可运行
+
+# 以下为可选依赖，仅 full 模式 / Web Demo 需要
+streamlit>=1.30.0        # Web 界面：streamlit run app.py
+transformers>=4.40.0     # 实验1 BERT/RoBERTa 情绪分类
+torch>=2.1.0             # 模型推理
+sentence-transformers>=3.0.0  # 实验2 句向量
+chromadb>=0.5.0          # 实验2 向量数据库
+langchain>=0.2.0         # 可选：Agent 编排（当前实现为等价的自研轻量编排）

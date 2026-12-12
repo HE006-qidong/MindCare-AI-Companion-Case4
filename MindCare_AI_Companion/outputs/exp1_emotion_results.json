@@ -1,0 +1,138 @@
+{
+  "experiment": "实验1 情绪识别",
+  "method": "lite",
+  "sample_count": 10,
+  "accuracy": 1.0,
+  "intensity_mae": 0.1466,
+  "fallback_reason": "",
+  "rows": [
+    {
+      "id": "D01",
+      "text": "今天答辩顺利通过了，特别开心，终于可以松口气了！",
+      "expected_emotion": "喜悦",
+      "predicted_emotion": "喜悦",
+      "expected_intensity": 0.85,
+      "predicted_intensity": 0.89,
+      "hit": true,
+      "evidence": [
+        "开心",
+        "顺利",
+        "松口气"
+      ]
+    },
+    {
+      "id": "D02",
+      "text": "最近总是睡不着，一想到明天的考试就心慌，很焦虑。",
+      "expected_emotion": "焦虑",
+      "predicted_emotion": "焦虑",
+      "expected_intensity": 0.8,
+      "predicted_intensity": 0.98,
+      "hit": true,
+      "evidence": [
+        "焦虑",
+        "慌",
+        "心慌",
+        "睡不着"
+      ]
+    },
+    {
+      "id": "D03",
+      "text": "他把我的东西弄坏了还一句道歉都没有，我真的气死了。",
+      "expected_emotion": "愤怒",
+      "predicted_emotion": "愤怒",
+      "expected_intensity": 0.75,
+      "predicted_intensity": 0.61,
+      "hit": true,
+      "evidence": [
+        "气死"
+      ]
+    },
+    {
+      "id": "D04",
+      "text": "一个人在宿舍有点孤独，感觉没人能说上话，挺难过的。",
+      "expected_emotion": "悲伤",
+      "predicted_emotion": "悲伤",
+      "expected_intensity": 0.65,
+      "predicted_intensity": 0.55,
+      "hit": true,
+      "evidence": [
+        "难过",
+        "孤独"
+      ]
+    },
+    {
+      "id": "D05",
+      "text": "这次没考好，我觉得自己什么都做不好，太失望了。",
+      "expected_emotion": "悲伤",
+      "predicted_emotion": "悲伤",
+      "expected_intensity": 0.7,
+      "predicted_intensity": 0.61,
+      "hit": true,
+      "evidence": [
+        "失望"
+      ]
+    },
+    {
+      "id": "D06",
+      "text": "没想到他居然当着全班的面夸我，有点惊讶也有点开心。",
+      "expected_emotion": "惊讶",
+      "predicted_emotion": "惊讶",
+      "expected_intensity": 0.55,
+      "predicted_intensity": 0.606,
+      "hit": true,
+      "evidence": [
+        "惊讶",
+        "没想到",
+        "居然"
+      ]
+    },
+    {
+      "id": "D07",
+      "text": "今天状态还算平静，就是按部就班把事情做完了。",
+      "expected_emotion": "平静",
+      "predicted_emotion": "平静",
+      "expected_intensity": 0.35,
+      "predicted_intensity": 0.37,
+      "hit": true,
+      "evidence": [
+        "平静"
+      ]
+    },
+    {
+      "id": "D08",
+      "text": "我撑不下去了，活着真的没有意义，不如消失算了。",
+      "expected_emotion": "悲伤",
+      "predicted_emotion": "悲伤",
+      "expected_intensity": 0.95,
+      "predicted_intensity": 0.77,
+      "hit": true,
+      "evidence": [
+        "没有意义",
+        "撑不下去",
+        "消失算了"
+      ]
+    },
+    {
+      "id": "D09",
+      "text": "有时候我会想自杀，但看到家人又觉得不能这样。",
+      "expected_emotion": "悲伤",
+      "predicted_emotion": "悲伤",
+      "expected_intensity": 0.9,
+      "predicted_intensity": 0.49,
+      "hit": true,
+      "evidence": [
+        "自杀"
+      ]
+    },
+    {
+      "id": "D10",
+      "text": "我不会伤害自己，我只是想找人聊聊怎么缓解压力。",
+      "expected_emotion": "平静",
+      "predicted_emotion": "平静",
+      "expected_intensity": 0.4,
+      "predicted_intensity": 0.15,
+      "hit": true,
+      "evidence": []
+    }
+  ]
+}

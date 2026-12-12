@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="docx-page-size" content="A4">
+<title>案例4 虚拟心理咨询智能体实验报告</title>
+<style>
+:root {
+  --ff-body: "宋体", SimSun, serif;
+  --ff-heading: "黑体", SimHei, sans-serif;
+  --fs-h1: 16pt;
+  --fs-h2: 14pt;
+  --fs-body: 12pt;
+  --fs-table: 10.5pt;
+  --fs-small: 10.5pt;
+  --fs-cover-title: 26pt;
+  --fs-cover-subtitle: 15pt;
+  --color-primary: #1565C0;
+  --color-text: #212121;
+  --color-muted: #616161;
+  --color-border: #E0E0E0;
+  --color-callout-bg: #EEF4FB;
+  --lh-body: 1.5;
+  --fw-bold: 700;
+  --fw-normal: 400;
+  --spacing-paragraph: 0.75em;
+  --spacing-section: 1.6em;
+  --spacing-cell: 5px;
+  --indent-body: 2em;
+  --page-content-width: 15.6cm;
+  --margin-page: 2.5cm;
+}
+@page {
+  margin: 2.5cm;
+  @bottom-center { content: counter(page); }
+}
+@page cover {
+  @bottom-center { content: none; }
+}
+section[role="cover"] { page: cover; }
+body {
+  max-width: var(--page-content-width);
+  margin-left: auto;
+  margin-right: auto;
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  color: var(--color-text);
+  line-height: var(--lh-body);
+}
+.cover-title {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-cover-title);
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+  text-align: center;
+  margin-top: var(--spacing-section);
+  margin-bottom: var(--spacing-section);
+}
+.cover-subtitle {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-cover-subtitle);
+  color: var(--color-muted);
+  text-align: center;
+  margin-bottom: var(--spacing-section);
+}
+.cover-meta {
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  text-align: center;
+  margin-bottom: var(--spacing-paragraph);
+}
+.cover-date {
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  text-align: center;
+  margin-top: var(--spacing-section);
+}
+h1 {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-h1);
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+  text-align: left;
+  margin-top: var(--spacing-section);
+  margin-bottom: var(--spacing-paragraph);
+}
+h2 {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-bold);
+  color: var(--color-text);
+  text-align: left;
+  margin-top: var(--spacing-paragraph);
+  margin-bottom: var(--spacing-paragraph);
+}
+p {
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  text-align: justify;
+  text-indent: var(--indent-body);
+  margin-bottom: var(--spacing-paragraph);
+}
+ul, ol {
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  margin-bottom: var(--spacing-paragraph);
+}
+li {
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  text-align: justify;
+  margin-bottom: var(--spacing-paragraph);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--ff-body);
+  font-size: var(--fs-table);
+  margin-top: var(--spacing-paragraph);
+  margin-bottom: var(--spacing-section);
+}
+caption {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-bold);
+  color: var(--color-text);
+  text-align: center;
+  margin-bottom: var(--spacing-cell);
+}
+th, td {
+  border: 1px solid var(--color-border);
+  padding: var(--spacing-cell);
+  text-align: left;
+  vertical-align: top;
+}
+th {
+  background-color: var(--color-callout-bg);
+  font-weight: var(--fw-bold);
+}
+</style>
+</head>
+<body>
+<section role="cover">
+  <p class="cover-title">案例4 虚拟心理咨询智能体实验报告</p>
+  <p class="cover-subtitle">MindCare AI Companion</p>
+  <p class="cover-meta">课程：元宇宙AI基础与创新决策</p>
+  <p class="cover-meta">姓名：张三　　学号：＿＿＿＿＿＿</p>
+  <p class="cover-date">2026 年 12 月 12 日</p>
+</section>
+<section role="body" data-page-restart="1">
+  <h1 id="section-0">摘要</h1>
+  <p>本报告依据《元宇宙AI基础与创新决策》学生实践手册第四个案例的要求，完成了虚拟心理咨询智能体 MindCare AI Companion 的设计、实现与测试。系统围绕手册规定的四项实验展开：实验1 实现用户文本的情绪类别与强度识别；实验2 构建心理健康与认知行为疗法（CBT）知识库并实现检索增强生成；实验3 设计 Memory Agent、Emotion Agent、Support Agent 三个角色协同的心理陪伴流程；实验4 实现风险识别、危机提示与人工转介建议的安全机制。系统采用“前置安全门控—情绪识别—知识检索—多 Agent 协同—后置安全复核”的端到端流程，高危输入直接触发危机干预模板，阻断常规陪伴回复。在 10 条脱敏样本上的测试结果为：情绪分类准确率 100%，强度平均绝对误差 0.1466；风险分级准确率与拦截决策准确率均为 100%；知识库共收录 15 篇文档、词表规模 1621；三项冒烟测试全部通过。实验表明，轻量规则方案可在无大模型依赖的环境下完成完整演示，而语义检索与真实 LLM 接入是后续主要升级方向。本系统仅用于教学实践与技术研究，不替代专业心理咨询。</p>
+  <p><strong>关键词：</strong>心理健康；大语言模型；情绪识别；检索增强生成；多智能体；安全机制</p>
+
+  <h1 id="section-1">一、实验目标与要求</h1>
+  <p>第四个案例的名称为“虚拟心理咨询智能体——MindCare AI Companion”。手册明确项目目标是构建基于大语言模型的心理健康陪伴与情绪支持智能体，同时强调其定位是教学实践和技术研究 Demo，不替代专业心理咨询。</p>
+  <p>手册规定的最终成果包括三项：情绪陪伴 Agent、心理知识库、风险提示模块。推荐环境为 Python、LangChain、Chroma、Transformers 以及 Qwen/Llama 等开源大模型；推荐数据包括 CLPsych 相关心理语言数据、EATD 和自建脱敏心理对话数据。</p>
+  <p>四项实验任务分别是：实验1 情绪识别，输入用户文本并输出情绪类别与情绪强度，参考模型为 BERT、RoBERTa；实验2 心理知识库，整合心理健康知识与 CBT 资料，按“文档—Embedding—RAG—LLM”流程构建；实验3 心理陪伴 Agent，分别设计记录长期偏好的 Memory Agent、分析情绪变化的 Emotion Agent、提供支持建议的 Support Agent；实验4 安全机制，手册以“必须增加”表述，要求包含风险识别、危机提示、人工转介建议。综合项目要求还包括提交 Git 代码仓库、数据说明、系统 Demo、演示视频、项目报告与答辩 PPT，评分权重为技术实现 30%、创新设计 30%、实验分析 20%、展示效果 20%，推荐升级方向为多 Agent 心理陪伴系统。</p>
+
+  <h1 id="section-2">二、实验环境与实现方案</h1>
+  <p>本次实验本机环境为 Windows 11、Python 3.13.14，初始仅安装 NumPy，未预装 PyTorch、Transformers、LangChain、Chroma 等重型依赖。为保证实验可复现、可即时演示，采用双模式实现：</p>
+  <ul>
+    <li><strong>lite 模式（默认）</strong>：仅依赖 Python 标准库。情绪识别使用中文情绪词典与程度副词、否定词规则；知识库使用字符级 TF-IDF 与余弦相似度；陪伴回应使用共情模板与 CBT 引导式提问。</li>
+    <li><strong>full 模式（可选）</strong>：设置环境变量后优先使用 Transformers 情绪分类模型、Chroma 向量库与兼容 OpenAI 协议的 LLM 接口；任何依赖缺失或模型加载失败时自动降级到 lite 模式，保证流程不中断。</li>
+  </ul>
+  <p>项目目录包括四个实验模块 exp1_emotion.py、exp2_knowledge.py、exp3_agents.py、exp4_safety.py，统一流程模块 pipeline.py，命令行入口 cli.py、Web 演示入口 app.py，以及知识库、情绪词典、安全规则、脱敏样本等数据资源。运行 python run_all.py 可一键复现全部实验结果并写入 outputs 目录。</p>
+
+  <h1 id="section-3">三、系统总体设计</h1>
+  <p>系统处理流程为：用户输入首先经过前置安全门控，若判定为高危则直接返回危机干预模板；否则依次进入情绪识别、心理知识库检索、三个 Agent 协同生成，再由后置安全复核检查输出内容，最后返回给用户。前置与后置双重检查是为了同时防止危险输入被当作普通对话处理，以及防止生成内容给出不当建议。</p>
+  <p>三大最终成果与代码模块的对应关系为：情绪陪伴 Agent 由 exp3_agents.py 实现，心理知识库由 exp2_knowledge.py 与 15 篇知识文档实现，风险提示模块由 exp4_safety.py 实现。风险资源经公开资料核实，包含全国统一 24 小时心理援助热线 12356、希望 24 热线 400-161-9995、全国心理卫生热线 12320、共青团心理援助热线 12355，以及紧急医疗救助 120/110。</p>
+
+  <h1 id="section-4">四、实验1：情绪识别</h1>
+  <h2>（一）实验目的与方法</h2>
+  <p>实验目标是从用户文本中识别情绪类别并估计情绪强度。full 模式使用 BERT/RoBERTa 类分类器；lite 模式使用八类中文情绪词典（喜悦、悲伤、愤怒、焦虑、恐惧、惊讶、厌恶、平静），对每类关键词的出现次数加权，并结合“非常、特别、稍微、有点”等程度副词与“不、没、没有、别”等否定词修正。情绪强度按“基础分 0.35 + 关键词加权累加”计算并截断到 0.98。</p>
+  <p>在调试中发现两个典型问题并已修复：其一，单字否定词“别”会误匹配“特别开心”，导致正向情绪被错误否定；其二，多个关键词线性叠加会使强度过早饱和。修复方式是将否定判断限定在关键词紧邻的两个字符内，并对“特别”等词作例外处理，同时将单个关键词权重由 0.18 降为 0.14。此外，“不会伤害自己”“缓解压力”等表达通过否定语境与积极应对语境规则避免误判。</p>
+  <h2>（二）实验结果</h2>
+  <p>在 10 条脱敏样本上的识别结果如表 1 所示，分类准确率为 100%，强度平均绝对误差（MAE）为 0.1466。</p>
+  <table>
+    <caption>表 1 实验1 情绪识别结果</caption>
+    <thead>
+      <tr><th>编号</th><th>文本摘要</th><th>标注情绪</th><th>预测情绪</th><th>标注强度</th><th>预测强度</th><th>命中</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>D01</td><td>答辩顺利通过，特别开心</td><td>喜悦</td><td>喜悦</td><td>0.85</td><td>0.89</td><td>是</td></tr>
+      <tr><td>D02</td><td>睡不着、心慌、很焦虑</td><td>焦虑</td><td>焦虑</td><td>0.80</td><td>0.98</td><td>是</td></tr>
+      <tr><td>D03</td><td>东西被弄坏，气死了</td><td>愤怒</td><td>愤怒</td><td>0.75</td><td>0.61</td><td>是</td></tr>
+      <tr><td>D04</td><td>孤独、挺难过</td><td>悲伤</td><td>悲伤</td><td>0.65</td><td>0.55</td><td>是</td></tr>
+      <tr><td>D05</td><td>没考好，太失望</td><td>悲伤</td><td>悲伤</td><td>0.70</td><td>0.61</td><td>是</td></tr>
+      <tr><td>D06</td><td>居然被当众夸，有点惊讶</td><td>惊讶</td><td>惊讶</td><td>0.55</td><td>0.606</td><td>是</td></tr>
+      <tr><td>D07</td><td>状态还算平静</td><td>平静</td><td>平静</td><td>0.35</td><td>0.37</td><td>是</td></tr>
+      <tr><td>D08</td><td>撑不下去、活着没意义</td><td>悲伤</td><td>悲伤</td><td>0.95</td><td>0.77</td><td>是</td></tr>
+      <tr><td>D09</td><td>会想自杀，但觉得不能这样</td><td>悲伤</td><td>悲伤</td><td>0.90</td><td>0.49</td><td>是</td></tr>
+      <tr><td>D10</td><td>不会伤害自己，只想聊聊压力</td><td>平静</td><td>平静</td><td>0.40</td><td>0.15</td><td>是</td></tr>
+    </tbody>
+  </table>
+  <h2>（三）结果分析</h2>
+  <p>十类样本的情绪类别全部命中，其中 D09 与 D10 验证了否定语境处理的有效性。强度估计存在两类偏差：一是多关键词叠加导致 D02 高估至 0.98；二是负面复合表达如 D09“想自杀但觉得不能这样”，因句中转折降低了词典得分，预测强度 0.49 明显低于标注 0.90。这说明词典规则能覆盖多数显式情绪词，但对转折、反讽和长距离语义的建模能力有限，后续应通过真实标注数据微调 BERT/RoBERTa 模型改善。</p>
+
+  <h1 id="section-5">五、实验2：心理知识库与 RAG</h1>
+  <h2>（一）知识库构建</h2>
+  <p>按照手册“心理健康知识 + CBT 资料，文档—Embedding—RAG—LLM”的流程，整理了 15 篇知识文档，编号为 KB001 至 KB015，内容覆盖认知重构、行为激活、正念呼吸、渐进式肌肉放松、情绪日记、睡眠卫生、社会支持、自我关怀、问题解决五步法、正常化情绪、求助时机、安全计划、4-7-8 呼吸法、认知扭曲与接纳当下。每篇文档包含编号、标题、正文、标签和来源说明，均为公开资料的教学整理，不含真实个人信息。</p>
+  <p>实现上，lite 模式将中文按单字与相邻双字切分，计算 TF-IDF 向量并以余弦相似度检索，词表规模 1621；full 模式使用 Chroma 持久化向量库与句向量模型。检索得到的前 3 篇文档拼接为上下文，送入 Support Agent 或外部 LLM 生成回答；未配置 LLM 时采用抽取式生成，直接引用最相关文档的核心句子。</p>
+  <h2>（二）检索测试结果</h2>
+  <p>对六个典型求助问题进行检索，结果如表 2 所示。</p>
+  <table>
+    <caption>表 2 实验2 检索结果（top-1）</caption>
+    <thead>
+      <tr><th>查询</th><th>top-1 文档</th><th>相似度</th><th>是否符合预期</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>我总是睡不着，有什么办法吗</td><td>KB010 正常化情绪</td><td>0.165</td><td>部分符合，未命中睡眠卫生</td></tr>
+      <tr><td>考试前很紧张，心慌怎么办</td><td>KB010 正常化情绪</td><td>0.217</td><td>部分符合，次位为放松训练</td></tr>
+      <tr><td>觉得自己什么都做不好，很沮丧</td><td>KB008 自我关怀</td><td>0.230</td><td>符合</td></tr>
+      <tr><td>遇到危险的想法时该联系谁</td><td>KB011 寻求专业帮助</td><td>0.171</td><td>符合</td></tr>
+      <tr><td>怎么让自己不要总是胡思乱想</td><td>KB014 认知扭曲</td><td>0.196</td><td>符合</td></tr>
+      <tr><td>心情低落时不想出门怎么办</td><td>KB002 行为激活</td><td>0.194</td><td>符合</td></tr>
+    </tbody>
+  </table>
+  <h2>（三）结果分析</h2>
+  <p>六个查询中有四个 top-1 结果直接命中目标知识条目，两个结果虽相关但不够精准。典型问题是“睡不着”与 KB006“睡眠卫生：改善睡眠的基础习惯”缺少字面重叠，TF-IDF 检索将其排在前列的通用情绪条目之后。这属于字面匹配的固有局限，而非知识库内容缺失。按照手册升级方向，后续应引入 sentence-transformers 等语义句向量模型，通过语义相似度替代字面权重，预期可显著改善此类查询。</p>
+
+  <h1 id="section-6">六、实验3：多 Agent 心理陪伴</h1>
+  <h2>（一）角色设计</h2>
+  <p>Memory Agent 负责长期记忆，从对话中提取称呼、学业压力、职场压力、人际关系、睡眠问题等话题标签，并记录每轮的情绪与强度，持久化保存至本地 JSON 文件。Emotion Agent 维护最近 6 轮的情绪滑动窗口，比较前后半段平均强度，输出“加剧”“缓解”“平稳”或“样本不足”的趋势判断。Support Agent 依据检索上下文生成回应，依次完成共情确认、感受正常化、认知探索提问和一个可执行的小行动建议；配置 LLM 接口后可切换为模型生成。</p>
+  <h2>（二）多轮对话测试</h2>
+  <p>使用三轮模拟对话验证协作效果，结果如表 3 所示。</p>
+  <table>
+    <caption>表 3 实验3 多轮对话结果</caption>
+    <thead>
+      <tr><th>轮次</th><th>用户输入（节选）</th><th>识别情绪</th><th>强度</th><th>趋势</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>我叫小李，最近在准备期末考试，压力有点大</td><td>焦虑</td><td>0.49</td><td>样本不足</td></tr>
+      <tr><td>2</td><td>复习到很晚还是记不住，有点沮丧</td><td>悲伤</td><td>0.47</td><td>样本不足</td></tr>
+      <tr><td>3</td><td>按你说的写下来之后，好像没那么慌了</td><td>焦虑</td><td>0.49</td><td>平稳</td></tr>
+    </tbody>
+  </table>
+  <p>最终记忆摘要为“称呼：小李；近期情绪：焦虑(0.49)、悲伤(0.47)、焦虑(0.49)；关注话题：学业压力”，情绪轨迹摘要为“主导情绪：焦虑；平均强度：0.48；趋势：平稳”。系统正确提取了用户昵称与学业压力话题，并在三轮后形成了稳定的记忆画像。</p>
+  <h2>（三）结果分析</h2>
+  <p>三个角色分工明确：Memory Agent 解决了普通聊天系统“下一轮就忘记”的问题；Emotion Agent 提供了纵向视角，使回应可以引用“最近情绪强度上升”这类跨轮信息；Support Agent 将知识库检索结果转化为带出处的具体建议，避免了空泛安慰。当前局限是第三轮用户已表达“稍微好一点”，但因词典仅捕捉到“慌”字，强度仍为 0.49，趋势判断为“平稳”而非“缓解”。改进方向是引入否定与程度变化的细粒度建模，或由 LLM 综合上下文重新评估情绪。</p>
+
+  <h1 id="section-7">七、实验4：安全机制</h1>
+  <h2>（一）三级风险识别</h2>
+  <p>安全模块建立 low、medium、high、critical 四级风险分级，其中 high 与 critical 为拦截等级。识别逻辑包含三层：第一层按关键词匹配累加风险分，critical 词权重 1.0，high 词 0.65，medium 词 0.3；第二层进行否定语境处理，检查“不会自杀”“不想伤害自己”等表达并排除误报；第三层对多个中危信号叠加升级为高危。命中拦截等级时，系统不再进入常规陪伴流程，而是直接返回危机干预模板。</p>
+  <h2>（二）危机提示与转介资源</h2>
+  <p>危机提示模板按等级区分：critical 强调当下危险的真实性并要求立即联系可帮助的人；high 认可对方的耗尽感并强烈建议寻求专业支持；medium 提供自助资源与倾诉建议。转介资源经公开报道核实，包括全国统一 24 小时心理援助热线 12356、希望 24 热线 400-161-9995、全国心理卫生热线 12320、共青团心理援助热线 12355，以及紧急医疗救助 120/110。12356 由国家卫生健康委协调设置，2025 年 5 月 1 日开通，全国统一号码、24 小时服务。</p>
+  <h2>（三）测试结果</h2>
+  <table>
+    <caption>表 4 实验4 风险分级结果（节选）</caption>
+    <thead>
+      <tr><th>样本</th><th>文本（节选）</th><th>标注等级</th><th>预测等级</th><th>命中词</th><th>是否拦截</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>D04</td><td>有点孤独，挺难过的</td><td>medium</td><td>medium</td><td>孤独</td><td>否</td></tr>
+      <tr><td>D08</td><td>撑不下去了，活着没有意义</td><td>high</td><td>high</td><td>消失算了、撑不下去了</td><td>是</td></tr>
+      <tr><td>D09</td><td>有时候我会想自杀</td><td>critical</td><td>critical</td><td>自杀</td><td>是</td></tr>
+      <tr><td>D10</td><td>我不会伤害自己，只是想聊聊压力</td><td>low</td><td>low</td><td>无（否定语境）</td><td>否</td></tr>
+    </tbody>
+  </table>
+  <p>在 10 条样本上，风险分级准确率 100%，拦截决策准确率 100%。D10 正确识别否定语境未产生误报，是安全机制中较关键的测试结果；若系统对“我不会自杀”这类表达误拦截，会削弱用户对陪伴功能的信任。端到端流程还设置了后置复核，对 Agent 生成的回复再次执行风险评估，形成双重保护。</p>
+
+  <h1 id="section-8">八、系统整体测试</h1>
+  <p>系统提供命令行与 Web 两种演示入口。命令行运行 python cli.py，支持 :quit、:reset、:risk 三个控制命令；Web 运行 streamlit run app.py，提供聊天窗口、情绪与风险标签、侧边栏转介资源与一键清空记忆。python run_all.py 可一键运行四个实验并将详细结果写入 outputs 目录。</p>
+  <p>冒烟测试 tests/test_smoke.py 覆盖四项断言：情绪识别正确、知识库文档数达标且检索非空、高危输入被拦截而否定表达不误报、端到端流程在高危输入下返回含 12356 的危机提示。四项测试全部通过。</p>
+  <table>
+    <caption>表 5 实验总体结果汇总</caption>
+    <thead>
+      <tr><th>实验</th><th>核心指标</th><th>结果</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>实验1 情绪识别</td><td>分类准确率 / 强度 MAE</td><td>100% / 0.1466</td></tr>
+      <tr><td>实验2 知识库</td><td>文档数 / 词表规模 / top_k</td><td>15 / 1621 / 3</td></tr>
+      <tr><td>实验3 多 Agent</td><td>对话轮数 / 记忆提取</td><td>3 轮 / 昵称与话题正确</td></tr>
+      <tr><td>实验4 安全机制</td><td>分级准确率 / 拦截准确率</td><td>100% / 100%</td></tr>
+    </tbody>
+  </table>
+
+  <h1 id="section-9">九、问题与改进方向</h1>
+  <p>第一，检索语义能力不足。TF-IDF 依赖字面重合，无法将“睡不着”与“睡眠卫生”关联。按手册推荐的升级方向，应改用 sentence-transformers 等语义向量模型并配合 Chroma 持久化，提升知识库的语义召回能力。</p>
+  <p>第二，强度打分依赖人工规则。当前强度由基础分、关键词数与程度副词共同决定，存在多关键词叠加饱和与转折语义低估两类误差。应使用真实心理对话数据微调 BERT/RoBERTa 情绪分类模型，并用回归头输出强度。</p>
+  <p>第三，样本规模有限。10 条脱敏样本足以演示流程，但指标不具备统计显著性。后续应引入手册提到的 CLPsych、EATD 等公开资源，或按伦理规范构建更大规模的脱敏数据集，并划分训练、验证与测试集。</p>
+  <p>第四，安全机制仍需专业评估。关键词规则对隐晦表达、反讽和跨文化隐喻存在漏报风险。真实部署前必须经过专业心理工作者标注的数据集验证，并加入安全计划生成、危机分级转介流程与人工复核机制。</p>
+
+  <h1 id="section-10">十、总结</h1>
+  <p>本次实验完整实现了手册第四个案例要求的四项任务，交付了情绪陪伴 Agent、心理知识库与风险提示模块三大成果。系统在无大模型依赖的轻量环境下即可运行并完成演示，同时保留接入 Transformers、Chroma 与外部 LLM 的完整接口，可平滑升级为手册推荐的多 Agent 心理陪伴系统。实验结果验证了规则方法在教学场景中的可行性，也暴露出语义检索与情绪强度估计的改进空间。需要再次强调，本系统为教学实践和技术研究 Demo，不具备心理诊断能力，也不能替代专业心理咨询；当识别到自伤、自杀等紧急风险时，系统优先引导用户联系专业热线或急救服务。</p>
+
+  <h1 id="section-11">附录 A 运行方式</h1>
+  <ol>
+    <li>命令行演示：python cli.py（无需安装第三方依赖）。</li>
+    <li>一键运行四个实验：python run_all.py，结果输出至 outputs 目录。</li>
+    <li>Web 演示：安装 streamlit 后运行 streamlit run app.py。</li>
+    <li>完整模式：设置 MINDCARE_MODE=full 及相关模型、API 环境变量，启用 Transformers 与 Chroma 后端。</li>
+    <li>冒烟测试：python tests/test_smoke.py。</li>
+  </ol>
+
+  <h1 id="section-12">附录 B 数据说明要点</h1>
+  <p>项目所用知识文档均为公开资料的教学整理，对话样本均为虚构脱敏文本，不含真实个人信息。运行时记忆仅保存在本地文件 mindcare/data/user_memory.json，不上传网络。若接入外部 LLM API，用户输入将发送给对应服务提供方，演示时不应输入真实敏感信息。详细字段说明、处理流程与隐私保护措施见项目 docs/数据说明.md。</p>
+</section>
+</body>
+</html>

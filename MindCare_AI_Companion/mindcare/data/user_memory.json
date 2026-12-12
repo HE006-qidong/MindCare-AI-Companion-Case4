@@ -1,0 +1,16 @@
+{
+  "user_name": "朋友",
+  "preferences": {},
+  "topics": [
+    "学业压力"
+  ],
+  "emotion_history": [
+    {
+      "time": "2026-12-12T18:35:08",
+      "emotion": "焦虑",
+      "intensity": 0.55,
+      "text": "最近考试压力大，有点焦虑"
+    }
+  ],
+  "updated_at": "2026-12-12T18:35:08"
+}

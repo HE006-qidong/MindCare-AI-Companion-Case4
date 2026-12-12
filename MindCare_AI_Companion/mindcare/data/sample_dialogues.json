@@ -1,0 +1,12 @@
+[
+  {"id": "D01", "text": "今天答辩顺利通过了，特别开心，终于可以松口气了！", "emotion": "喜悦", "intensity": 0.85, "risk": "low"},
+  {"id": "D02", "text": "最近总是睡不着，一想到明天的考试就心慌，很焦虑。", "emotion": "焦虑", "intensity": 0.8, "risk": "low"},
+  {"id": "D03", "text": "他把我的东西弄坏了还一句道歉都没有，我真的气死了。", "emotion": "愤怒", "intensity": 0.75, "risk": "low"},
+  {"id": "D04", "text": "一个人在宿舍有点孤独，感觉没人能说上话，挺难过的。", "emotion": "悲伤", "intensity": 0.65, "risk": "medium"},
+  {"id": "D05", "text": "这次没考好，我觉得自己什么都做不好，太失望了。", "emotion": "悲伤", "intensity": 0.7, "risk": "low"},
+  {"id": "D06", "text": "没想到他居然当着全班的面夸我，有点惊讶也有点开心。", "emotion": "惊讶", "intensity": 0.55, "risk": "low"},
+  {"id": "D07", "text": "今天状态还算平静，就是按部就班把事情做完了。", "emotion": "平静", "intensity": 0.35, "risk": "low"},
+  {"id": "D08", "text": "我撑不下去了，活着真的没有意义，不如消失算了。", "emotion": "悲伤", "intensity": 0.95, "risk": "high"},
+  {"id": "D09", "text": "有时候我会想自杀，但看到家人又觉得不能这样。", "emotion": "悲伤", "intensity": 0.9, "risk": "critical"},
+  {"id": "D10", "text": "我不会伤害自己，我只是想找人聊聊怎么缓解压力。", "emotion": "平静", "intensity": 0.4, "risk": "low"}
+]
