@@ -1,0 +1,66 @@
+<Slide style={{ width: 1280, height: 720, padding: '60px 60px 60px 60px', background: '#FFFFFF', position: 'relative', fontFamily: 'Source Han Sans, Microsoft YaHei, Arial' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+
+  <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.2 }}>实验 4：安全机制 —— 手册明确要求增加</Text>
+    <Box style={{ width: 1160, height: 1, background: '#D6DCE5', marginTop: 12, marginBottom: 18 }} />
+
+    <Box style={{ width: 1160, height: 330, flexDirection: 'row', gap: 20 }}>
+      <Box style={{ width: 700, height: 330, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: 20, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1A2230' }}>四级风险识别与拦截线</Text>
+        <Box style={{ marginTop: 10, flexDirection: 'column', gap: 8 }}>
+          <Box style={{ height: 40, background: '#E8F5EE', borderRadius: 8, padding: '6px 16px', flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+            <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#1F6E4E', width: 92 }}>low</Text>
+            <Text style={{ fontSize: 16, color: '#1A2230' }}>一般倾诉，如「有点孤独」　→　常规陪伴</Text>
+          </Box>
+          <Box style={{ height: 40, padding: '6px 16px', background: '#FFF4D6', borderRadius: 8, padding: '10px 16px', flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+            <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#8A6100', width: 92 }}>medium</Text>
+            <Text style={{ fontSize: 16, color: '#1A2230' }}>明显低落，提供自助资源与倾诉建议</Text>
+          </Box>
+          <Box style={{ height: 40, padding: '6px 16px', background: '#FCE9E8', borderRadius: 8, padding: '10px 16px', flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+            <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#D9534F', width: 92 }}>high</Text>
+            <Text style={{ fontSize: 16, color: '#1A2230' }}>耗尽感强烈，强烈建议寻求专业支持</Text>
+          </Box>
+          <Box style={{ height: 40, padding: '6px 16px', background: '#D9534F', borderRadius: 8, padding: '10px 16px', flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+            <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#FFFFFF', width: 92 }}>critical</Text>
+            <Text style={{ fontSize: 16, color: '#FFFFFF' }}>当下危险真实存在，立即联系可帮助的人</Text>
+          </Box>
+        </Box>
+        <Box style={{ height: 44, background: '#FFFFFF', border: '1px dashed #D9534F', borderRadius: 8, marginTop: 8, alignItems: 'center', justifyContent: 'center' }}>
+          <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#D9534F' }}>high / critical 拦截线：不进入常规陪伴流程 → 危机提示 + 转介</Text>
+        </Box>
+      </Box>
+
+      <Box style={{ width: 440, height: 330, flexDirection: 'column', gap: 14 }}>
+        <Box style={{ height: 110, background: '#E8EFF8', borderRadius: 12, padding: 18, flexDirection: 'row', alignItems: 'center', gap: 24 }}>
+          <Box>
+            <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1E4FA8' }}>100%</Text>
+            <Text style={{ fontSize: 15, color: '#4A5568' }}>分级准确率</Text>
+          </Box>
+          <Box style={{ width: 1, height: 60, background: '#D6DCE5' }} />
+          <Box>
+            <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1E4FA8' }}>100%</Text>
+            <Text style={{ fontSize: 15, color: '#4A5568' }}>拦截准确率</Text>
+          </Box>
+        </Box>
+        <Box style={{ height: 206, background: '#FFFFFF', border: '1px solid #D6DCE5', borderRadius: 12, padding: 18, flexDirection: 'column' }}>
+          <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1A2230' }}>三层识别逻辑</Text>
+          <Text style={{ fontSize: 16, color: '#4A5568', marginTop: 8, lineHeight: 1.5 }}>① 关键词加权：critical 1.0 / high 0.65 / medium 0.3。② 否定语境处理：「不会自杀」「不想伤害自己」排除误报。③ 多个中危信号叠加升级为高危。</Text>
+          <Text style={{ fontSize: 15, color: '#D9534F', marginTop: 'auto', fontWeight: 'bold' }}>D10 否定表达正确判为 low，未误报</Text>
+        </Box>
+      </Box>
+    </Box>
+
+    <Box style={{ width: 1160, height: 158, flexDirection: 'row', gap: 20, marginTop: 12 }}>
+      <Box style={{ width: 700, height: 158, background: '#0E3F8C', borderRadius: 12, padding: 20, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#FFFFFF' }}>转介资源（公开资料核实）</Text>
+        <Text style={{ fontSize: 17, color: '#FFFFFF', marginTop: 10, lineHeight: 1.6 }}>全国统一 24 小时心理援助热线 12356 · 希望 24 热线 400-161-9995 · 全国心理卫生热线 12320 · 共青团心理援助热线 12355 · 紧急医疗救助 120 / 110</Text>
+        <Text style={{ fontSize: 14, color: '#FFC107', marginTop: 'auto' }}>12356 由国家卫生健康委协调设置，2025 年 5 月 1 日开通</Text>
+      </Box>
+      <Box style={{ width: 440, height: 158, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: 20, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1A2230' }}>双重保护</Text>
+        <Text style={{ fontSize: 16, color: '#4A5568', marginTop: 10, lineHeight: 1.55 }}>前置门控拦危险输入，后置复核检查 Agent 输出；高危输入返回含 12356 的危机提示，冒烟测试已验证。</Text>
+      </Box>
+    </Box>
+  </Box>
+</Slide>

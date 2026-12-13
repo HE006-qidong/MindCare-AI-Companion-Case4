@@ -14,6 +14,15 @@ __pycache__/
 venv/
 .pytest_cache/
 
+# PPT 制作缓存与日志（非交付物）
+.slidep/
+.slidep/
+**/.slidep/
+**/.cache/
+
+# 演示视频生成中间产物（成品 mp4 保留）
+案例4_MindCare答辩PPT/assets/
+
 # 编辑器 / 系统文件
 .DS_Store
 Thumbs.db

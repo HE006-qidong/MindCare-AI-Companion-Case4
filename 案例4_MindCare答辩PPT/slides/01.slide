@@ -1,0 +1,42 @@
+<Slide style={{ width: 1280, height: 720, padding: '60px 60px 60px 60px', background: '#FFFFFF', position: 'relative', fontFamily: 'Source Han Sans, Microsoft YaHei, Arial' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 10, background: '#1E4FA8' }} />
+  <Box style={{ position: 'absolute', top: 0, right: 0, width: 220, height: 10, background: '#0E3F8C' }} />
+
+  <Box style={{ width: 1160, height: 600, flexDirection: 'column', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 18, color: '#1E4FA8', letterSpacing: 2, marginBottom: 28 }}>
+      《元宇宙AI基础与创新决策》· 学生实践手册 · 案例 04
+    </Text>
+
+    <Text style={{ fontSize: 66, fontWeight: 'bold', color: '#1A2230', lineHeight: 1.18, letterSpacing: 2 }}>
+      虚拟心理咨询智能体<br />设计与实现
+    </Text>
+
+    <Text style={{ fontSize: 23, color: '#4A5568', marginTop: 18, letterSpacing: 0.5 }}>
+      MindCare AI Companion — A Multi-Agent Emotional Support System
+    </Text>
+
+    <Box style={{ width: 132, height: 3, background: '#1E4FA8', marginTop: 30, marginBottom: 26 }} />
+
+    <Text style={{ fontSize: 24, color: '#0E3F8C', fontWeight: 'bold' }}>
+      四项实验 · 三大成果 · 一套安全机制
+    </Text>
+
+    <Box style={{ flexDirection: 'row', gap: 14, marginTop: 22 }}>
+      <Box style={{ padding: '10px 20px', background: '#E8EFF8', borderRadius: 20, border: '1px solid #D6DCE5' }}>
+        <Text style={{ fontSize: 18, color: '#1E4FA8', fontWeight: 'bold' }}>情绪陪伴 Agent</Text>
+      </Box>
+      <Box style={{ padding: '10px 20px', background: '#E8EFF8', borderRadius: 20, border: '1px solid #D6DCE5' }}>
+        <Text style={{ fontSize: 18, color: '#1E4FA8', fontWeight: 'bold' }}>心理知识库 RAG</Text>
+      </Box>
+      <Box style={{ padding: '10px 20px', background: '#FCE9E8', borderRadius: 20, border: '1px solid #F0C9C7' }}>
+        <Text style={{ fontSize: 18, color: '#D9534F', fontWeight: 'bold' }}>风险提示模块</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ flexDirection: 'row', gap: 36, marginTop: 54 }}>
+      <Text style={{ fontSize: 18, color: '#4A5568' }}>汇报人：贺启东</Text>
+      <Text style={{ fontSize: 18, color: '#4A5568' }}>课程：《元宇宙AI基础与创新决策》</Text>
+      <Text style={{ fontSize: 18, color: '#4A5568' }}>时间：2026 年 12 月</Text>
+    </Box>
+  </Box>
+</Slide>

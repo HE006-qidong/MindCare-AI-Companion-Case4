@@ -1,0 +1,47 @@
+<Slide style={{ width: 1280, height: 720, padding: '60px 60px 60px 60px', background: '#FFFFFF', position: 'relative', fontFamily: 'Source Han Sans, Microsoft YaHei, Arial' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+
+  <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.2 }}>问题与改进方向</Text>
+    <Box style={{ width: 1160, height: 1, background: '#D6DCE5', marginTop: 12, marginBottom: 18 }} />
+
+    <Box style={{ width: 1160, height: 424, flexDirection: 'row', flexWrap: 'wrap', gap: 20 }}>
+      <Box style={{ width: 570, height: 202, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: 20, flexDirection: 'column' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+          <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1E4FA8' }}>01</Text>
+          <Text style={{ fontSize: 23, fontWeight: 'bold', color: '#1A2230' }}>检索语义能力不足</Text>
+        </Box>
+        <Text style={{ fontSize: 16, color: '#4A5568', marginTop: 10, lineHeight: 1.5 }}>现状：TF-IDF 依赖字面重合，「睡不着」无法关联 KB006 睡眠卫生，6 项查询 2 项不精准。</Text>
+        <Text style={{ fontSize: 16, color: '#0E3F8C', marginTop: 'auto', fontWeight: 'bold' }}>改进：sentence-transformers 语义向量 + Chroma</Text>
+      </Box>
+      <Box style={{ width: 570, height: 202, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: 20, flexDirection: 'column' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+          <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1E4FA8' }}>02</Text>
+          <Text style={{ fontSize: 23, fontWeight: 'bold', color: '#1A2230' }}>强度打分依赖规则</Text>
+        </Box>
+        <Text style={{ fontSize: 16, color: '#4A5568', marginTop: 10, lineHeight: 1.5 }}>现状：基础分 + 关键词叠加，出现多词饱和（D02 高估）与转折低估（D09 = 0.49 vs 0.90）。</Text>
+        <Text style={{ fontSize: 16, color: '#0E3F8C', marginTop: 'auto', fontWeight: 'bold' }}>改进：真实数据微调 BERT / RoBERTa + 回归头</Text>
+      </Box>
+      <Box style={{ width: 570, height: 202, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: 20, flexDirection: 'column' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+          <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1E4FA8' }}>03</Text>
+          <Text style={{ fontSize: 23, fontWeight: 'bold', color: '#1A2230' }}>样本规模有限</Text>
+        </Box>
+        <Text style={{ fontSize: 16, color: '#4A5568', marginTop: 10, lineHeight: 1.5 }}>现状：10 条脱敏样本足以演示流程，但指标不具备统计显著性，结论仅作教学验证。</Text>
+        <Text style={{ fontSize: 16, color: '#0E3F8C', marginTop: 'auto', fontWeight: 'bold' }}>改进：引入 CLPsych / EATD，划分训练验证测试集</Text>
+      </Box>
+      <Box style={{ width: 570, height: 202, background: '#FCECEB', border: '1px solid #F0C9C7', borderRadius: 12, padding: 20, flexDirection: 'column' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+          <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#D9534F' }}>04</Text>
+          <Text style={{ fontSize: 23, fontWeight: 'bold', color: '#1A2230' }}>安全机制需专业评估</Text>
+        </Box>
+        <Text style={{ fontSize: 16, color: '#4A5568', marginTop: 10, lineHeight: 1.5 }}>现状：关键词规则对隐晦表达、反讽和隐喻存在漏报风险，不能据此判断真实危机。</Text>
+        <Text style={{ fontSize: 16, color: '#D9534F', marginTop: 'auto', fontWeight: 'bold' }}>改进：专业标注验证 + 安全计划生成 + 人工复核</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ width: 1160, height: 66, background: '#0E3F8C', borderRadius: 10, padding: '14px 24px', flexDirection: 'column', justifyContent: 'center', marginTop: 12 }}>
+      <Text style={{ fontSize: 17, color: '#FFFFFF', lineHeight: 1.5 }}>四项局限均对应明确技术路径，且全部落在手册给出的升级方向内；系统结构已为这些升级预留接口，替换后端不必重写流程。</Text>
+    </Box>
+  </Box>
+</Slide>

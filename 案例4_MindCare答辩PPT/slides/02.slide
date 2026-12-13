@@ -1,0 +1,40 @@
+<Slide style={{ width: 1280, height: 720, padding: '60px 60px 60px 60px', background: '#FFFFFF', position: 'relative', fontFamily: 'Source Han Sans, Microsoft YaHei, Arial' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+
+  <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.2 }}>目录</Text>
+    <Text style={{ fontSize: 16, color: '#4A5568', marginTop: 4 }}>CONTENTS</Text>
+    <Box style={{ width: 1160, height: 1, background: '#D6DCE5', marginTop: 12, marginBottom: 22 }} />
+
+    <Box style={{ width: 1160, height: 472, flexDirection: 'column', gap: 24 }}>
+      <Box style={{ flexDirection: 'row', gap: 24, height: 224 }}>
+        <Box style={{ width: 568, height: 224, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: 24, flexDirection: 'column' }}>
+          <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.1 }}>01</Text>
+          <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1A2230', marginTop: 12 }}>任务与总体方案</Text>
+          <Text style={{ fontSize: 17, color: '#4A5568', marginTop: 10, lineHeight: 1.5 }}>手册要求与三大成果<br />双模式实现 · 端到端系统流程</Text>
+          <Text style={{ fontSize: 15, color: '#4A5568', marginTop: 10 }}>P3 — P4</Text>
+        </Box>
+        <Box style={{ width: 568, height: 224, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: 24, flexDirection: 'column' }}>
+          <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.1 }}>02</Text>
+          <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1A2230', marginTop: 12 }}>四项实验实现</Text>
+          <Text style={{ fontSize: 17, color: '#4A5568', marginTop: 10, lineHeight: 1.5 }}>情绪识别 · 知识库 RAG<br />多 Agent 陪伴 · 安全机制</Text>
+          <Text style={{ fontSize: 15, color: '#4A5568', marginTop: 10 }}>P5 — P8</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', gap: 24, height: 224 }}>
+        <Box style={{ width: 568, height: 224, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: 24, flexDirection: 'column' }}>
+          <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.1 }}>03</Text>
+          <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1A2230', marginTop: 12 }}>总体结果与验证</Text>
+          <Text style={{ fontSize: 17, color: '#4A5568', marginTop: 10, lineHeight: 1.5 }}>四项实验关键指标<br />冒烟测试与结果追溯</Text>
+          <Text style={{ fontSize: 15, color: '#4A5568', marginTop: 10 }}>P9</Text>
+        </Box>
+        <Box style={{ width: 568, height: 224, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: 24, flexDirection: 'column' }}>
+          <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.1 }}>04</Text>
+          <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1A2230', marginTop: 12 }}>问题与改进方向</Text>
+          <Text style={{ fontSize: 17, color: '#4A5568', marginTop: 10, lineHeight: 1.5 }}>四项局限与对应升级路径<br />总结与适用边界</Text>
+          <Text style={{ fontSize: 15, color: '#4A5568', marginTop: 10 }}>P10 — P11</Text>
+        </Box>
+      </Box>
+    </Box>
+  </Box>
+</Slide>

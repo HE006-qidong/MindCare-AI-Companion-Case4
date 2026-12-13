@@ -1,0 +1,58 @@
+<Slide style={{ width: 1280, height: 720, padding: '60px 60px 60px 60px', background: '#FFFFFF', position: 'relative', fontFamily: 'Source Han Sans, Microsoft YaHei, Arial' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+
+  <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.2 }}>总体结果：四项实验全部达成</Text>
+    <Box style={{ width: 1160, height: 1, background: '#D6DCE5', marginTop: 12, marginBottom: 18 }} />
+
+    <Box style={{ width: 1160, height: 168, flexDirection: 'row', gap: 20 }}>
+      <Box style={{ width: 373, height: 168, background: '#0E3F8C', borderRadius: 12, padding: 20, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 56, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.1 }}>100%</Text>
+        <Text style={{ fontSize: 18, color: '#FFFFFF', marginTop: 8 }}>情绪分类准确率</Text>
+        <Text style={{ fontSize: 15, color: '#BFD4F2', marginTop: 'auto' }}>10 条脱敏样本全部命中</Text>
+      </Box>
+      <Box style={{ width: 373, height: 168, background: '#1E4FA8', borderRadius: 12, padding: 20, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 56, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.1 }}>100%</Text>
+        <Text style={{ fontSize: 18, color: '#FFFFFF', marginTop: 8 }}>风险分级 / 拦截准确率</Text>
+        <Text style={{ fontSize: 15, color: '#D6E6FA', marginTop: 'auto' }}>否定表达未误报，高危全拦截</Text>
+      </Box>
+      <Box style={{ width: 374, height: 168, background: '#E8EFF8', borderRadius: 12, padding: 20, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 56, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.1 }}>4 / 4</Text>
+        <Text style={{ fontSize: 18, color: '#1A2230', marginTop: 8 }}>冒烟测试全部通过</Text>
+        <Text style={{ fontSize: 15, color: '#4A5568', marginTop: 'auto' }}>情绪 · 知识库 · 安全 · 端到端</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ width: 1160, height: 258, background: '#FFFFFF', border: '1px solid #D6DCE5', borderRadius: 12, padding: 20, marginTop: 14, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1A2230', marginBottom: 12 }}>实验结果汇总（数据来自 outputs/ 下四个 JSON）</Text>
+      <Table
+        style={{ width: '100%', height: 176 }}
+        defaultTextStyle={{ fontSize: 17, textAlign: 'center', color: '#1A2230' }}
+        defaultCellStyle={{ border: { left: { width: 1, color: '#E5E7EB' }, right: { width: 1, color: '#E5E7EB' }, top: { width: 1, color: '#E5E7EB' }, bottom: { width: 1, color: '#E5E7EB' } } }}
+        cells={[
+          [
+            { text: '实验', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '核心指标', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '结果', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+          ],
+          ['实验1 情绪识别', '分类准确率 / 强度 MAE', { text: '100% / 0.1466', textStyle: { bold: true, color: '#1E4FA8' } }],
+          [
+            { text: '实验2 知识库', cellStyle: { background: { color: '#F7F9FC' } } },
+            { text: '文档数 / 词表 / top_k', cellStyle: { background: { color: '#F7F9FC' } } },
+            { text: '15 / 1621 / 3', textStyle: { bold: true, color: '#1E4FA8' }, cellStyle: { background: { color: '#F7F9FC' } } },
+          ],
+          ['实验3 多 Agent', '对话轮数 / 记忆提取', { text: '3 轮 / 昵称与话题正确', textStyle: { bold: true, color: '#1E4FA8' } }],
+          [
+            { text: '实验4 安全机制', cellStyle: { background: { color: '#F7F9FC' } } },
+            { text: '分级准确率 / 拦截准确率', cellStyle: { background: { color: '#F7F9FC' } } },
+            { text: '100% / 100%', textStyle: { bold: true, color: '#D9534F' }, cellStyle: { background: { color: '#F7F9FC' } } },
+          ],
+        ]}
+      />
+    </Box>
+
+    <Box style={{ width: 1160, height: 64, background: '#E8EFF8', borderRadius: 10, padding: '16px 24px', flexDirection: 'column', justifyContent: 'center', marginTop: 14 }}>
+      <Text style={{ fontSize: 16, color: '#0E3F8C', lineHeight: 1.45 }}>判断：规则方案在无大模型环境下足以完成完整教学演示；实验1 的转折低估与实验2 的召回不准，指向语义建模而非流程缺失，因此升级路径清晰。</Text>
+    </Box>
+  </Box>
+</Slide>

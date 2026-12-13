@@ -1,0 +1,43 @@
+<Slide style={{ width: 1280, height: 720, padding: '60px 60px 60px 60px', background: '#FFFFFF', position: 'relative', fontFamily: 'Source Han Sans, Microsoft YaHei, Arial' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+
+  <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.2 }}>总结</Text>
+    <Box style={{ width: 1160, height: 1, background: '#D6DCE5', marginTop: 12, marginBottom: 18 }} />
+
+    <Box style={{ width: 1160, height: 406, flexDirection: 'column', gap: 16 }}>
+      <Box style={{ width: 1160, height: 124, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: 20, flexDirection: 'row', gap: 22, alignItems: 'center' }}>
+        <Box style={{ width: 56, height: 56, background: '#E8EFF8', borderRadius: 12, alignItems: 'center', justifyContent: 'center' }}>
+          <FAIcon name='check-circle' style={{ fill: '#1E4FA8', width: 30, height: 30 }} />
+        </Box>
+        <Box style={{ flex: 1, flexDirection: 'column' }}>
+          <Text style={{ fontSize: 23, fontWeight: 'bold', color: '#1A2230' }}>交付成果</Text>
+          <Text style={{ fontSize: 17, color: '#4A5568', marginTop: 8, lineHeight: 1.5 }}>情绪陪伴 Agent、心理知识库、风险提示模块三项成果全部实现；四项实验任务按要求完成，代码与数据已提交至 Git 仓库。</Text>
+        </Box>
+      </Box>
+      <Box style={{ width: 1160, height: 124, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: 20, flexDirection: 'row', gap: 22, alignItems: 'center' }}>
+        <Box style={{ width: 56, height: 56, background: '#E8EFF8', borderRadius: 12, alignItems: 'center', justifyContent: 'center' }}>
+          <FAIcon name='chart-line' style={{ fill: '#1E4FA8', width: 30, height: 30 }} />
+        </Box>
+        <Box style={{ flex: 1, flexDirection: 'column' }}>
+          <Text style={{ fontSize: 23, fontWeight: 'bold', color: '#1A2230' }}>验证结论</Text>
+          <Text style={{ fontSize: 17, color: '#4A5568', marginTop: 8, lineHeight: 1.5 }}>lite / full 双模式保证零依赖可演示、可平滑升级；情绪与安全两项准确率均达 100%，冒烟测试 4 项全部通过。</Text>
+        </Box>
+      </Box>
+      <Box style={{ width: 1160, height: 124, background: '#FCECEB', border: '1px solid #F0C9C7', borderRadius: 12, padding: 20, flexDirection: 'row', gap: 22, alignItems: 'center' }}>
+        <Box style={{ width: 56, height: 56, background: '#F8D7D5', borderRadius: 12, alignItems: 'center', justifyContent: 'center' }}>
+          <FAIcon name='shield' style={{ fill: '#D9534F', width: 30, height: 30 }} />
+        </Box>
+        <Box style={{ flex: 1, flexDirection: 'column' }}>
+          <Text style={{ fontSize: 23, fontWeight: 'bold', color: '#1A2230' }}>适用边界</Text>
+          <Text style={{ fontSize: 17, color: '#4A5568', marginTop: 8, lineHeight: 1.5 }}>系统为教学实践与技术研究 Demo，不具备心理诊断能力，不能替代专业心理咨询；识别到紧急风险时优先引导联系热线或急救服务。</Text>
+        </Box>
+      </Box>
+    </Box>
+
+    <Box style={{ width: 1160, height: 84, background: '#0E3F8C', borderRadius: 12, padding: '20px 28px', flexDirection: 'column', justifyContent: 'center', marginTop: 16 }}>
+      <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#FFFFFF' }}>规则方法在教学场景可行，语义建模是下一步</Text>
+      <Text style={{ fontSize: 16, color: '#BFD4F2', marginTop: 8 }}>完整流程已跑通、指标可复现、升级路径明确</Text>
+    </Box>
+  </Box>
+</Slide>

@@ -1,0 +1,78 @@
+<Slide style={{ width: 1280, height: 720, padding: '60px 60px 60px 60px', background: '#FFFFFF', position: 'relative', fontFamily: 'Source Han Sans, Microsoft YaHei, Arial' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+
+  <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+    <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.2 }}>实验 1：用户文本情绪识别</Text>
+    <Box style={{ width: 1160, height: 1, background: '#D6DCE5', marginTop: 12, marginBottom: 18 }} />
+
+    <Box style={{ width: 1160, height: 512, flexDirection: 'row', gap: 24 }}>
+      <Box style={{ width: 738, height: 512, flexDirection: 'column', gap: 12 }}>
+        <Box style={{ width: 738, height: 44, background: '#0E3F8C', borderRadius: 8, padding: '10px 18px' }}>
+          <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#FFFFFF' }}>脱敏样本识别结果（10 条节选 6 条）</Text>
+        </Box>
+        <Box style={{ width: 738, height: 456, background: '#FFFFFF', border: '1px solid #D6DCE5', borderRadius: 10, overflow: 'hidden' }}>
+          <Table
+            style={{ width: '100%', height: '100%' }}
+            defaultTextStyle={{ fontSize: 16, textAlign: 'center', color: '#1A2230' }}
+            defaultCellStyle={{ border: { left: { width: 1, color: '#E5E7EB' }, right: { width: 1, color: '#E5E7EB' }, top: { width: 1, color: '#E5E7EB' }, bottom: { width: 1, color: '#E5E7EB' } } }}
+            cells={[
+              [
+                { text: '样本', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+                { text: '文本要点', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+                { text: '标注', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+                { text: '预测', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+                { text: '强度', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+              ],
+              ['D01', '答辩顺利通过，特别开心', '喜悦', { text: '喜悦 ✓', textStyle: { color: '#1E4FA8', bold: true } }, '0.89'],
+              [
+                { text: 'D02', cellStyle: { background: { color: '#F7F9FC' } } },
+                { text: '睡不着、心慌、很焦虑', cellStyle: { background: { color: '#F7F9FC' } } },
+                { text: '焦虑', cellStyle: { background: { color: '#F7F9FC' } } },
+                { text: '焦虑 ✓', cellStyle: { background: { color: '#F7F9FC' } } },
+                { text: '0.98', cellStyle: { background: { color: '#F7F9FC' } } },
+              ],
+              ['D04', '孤独、挺难过', '悲伤', { text: '悲伤 ✓', textStyle: { color: '#1E4FA8', bold: true } }, '0.55'],
+              [
+                { text: 'D08', cellStyle: { background: { color: '#F7F9FC' } } },
+                { text: '撑不下去、活着没意义', cellStyle: { background: { color: '#F7F9FC' } } },
+                { text: '悲伤', cellStyle: { background: { color: '#F7F9FC' } } },
+                { text: '悲伤 ✓', cellStyle: { background: { color: '#F7F9FC' } } },
+                { text: '0.77', cellStyle: { background: { color: '#F7F9FC' } } },
+              ],
+              ['D09', '想自杀，但觉得不能这样', '悲伤', { text: '悲伤 ✓', textStyle: { color: '#1E4FA8', bold: true } }, '0.49'],
+              [
+                { text: 'D10', cellStyle: { background: { color: '#F7F9FC' } } },
+                { text: '不会伤害自己，只想聊聊压力', cellStyle: { background: { color: '#F7F9FC' } } },
+                { text: '平静', cellStyle: { background: { color: '#F7F9FC' } } },
+                { text: '平静 ✓', cellStyle: { background: { color: '#F7F9FC' } } },
+                { text: '0.15', cellStyle: { background: { color: '#F7F9FC' } } },
+              ],
+            ]}
+          />
+        </Box>
+      </Box>
+
+      <Box style={{ width: 398, height: 512, flexDirection: 'column', gap: 14 }}>
+        <Box style={{ height: 118, background: '#E8EFF8', borderRadius: 12, padding: 18, flexDirection: 'row', alignItems: 'center', gap: 20 }}>
+          <Box>
+            <Text style={{ fontSize: 52, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1 }}>100%</Text>
+            <Text style={{ fontSize: 15, color: '#4A5568', marginTop: 6 }}>分类准确率</Text>
+          </Box>
+          <Box style={{ width: 1, height: 62, background: '#D6DCE5' }} />
+          <Box>
+            <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1 }}>0.1466</Text>
+            <Text style={{ fontSize: 15, color: '#4A5568', marginTop: 6 }}>强度 MAE</Text>
+          </Box>
+        </Box>
+        <Box style={{ height: 180, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: 20, flexDirection: 'column' }}>
+          <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1A2230' }}>方法与修复</Text>
+          <Text style={{ fontSize: 16, color: '#4A5568', marginTop: 10, lineHeight: 1.5 }}>八类情绪词典 + 程度副词 + 否定词修正。调试中发现「别」误匹配「特别开心」、多词叠加强度饱和，已将否定限定在关键词紧邻两字内，权重由 0.18 降为 0.14。</Text>
+        </Box>
+        <Box style={{ height: 186, background: '#FFFFFF', border: '1px solid #D6DCE5', borderRadius: 12, padding: 20, flexDirection: 'column' }}>
+          <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1A2230' }}>结果分析</Text>
+          <Text style={{ fontSize: 16, color: '#4A5568', marginTop: 10, lineHeight: 1.5 }}>D09、D10 验证了否定语境处理有效；D02 多关键词叠加高估至 0.98，D09 转折句低估至 0.49，说明词典对转折与长距离语义建模有限。</Text>
+        </Box>
+      </Box>
+    </Box>
+  </Box>
+</Slide>

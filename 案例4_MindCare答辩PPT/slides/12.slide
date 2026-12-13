@@ -1,0 +1,14 @@
+<Slide style={{ width: 1280, height: 720, padding: '60px 60px 60px 60px', background: '#FFFFFF', position: 'relative', fontFamily: 'Source Han Sans, Microsoft YaHei, Arial' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 10, background: '#1E4FA8' }} />
+  <Box style={{ position: 'absolute', top: 0, right: 0, width: 220, height: 10, background: '#0E3F8C' }} />
+
+  <Box style={{ width: 1160, height: 600, flexDirection: 'column', justifyContent: 'center', alignItems: 'center' }}>
+    <Text style={{ fontSize: 72, fontWeight: 'bold', color: '#1E4FA8', letterSpacing: 8 }}>谢谢聆听</Text>
+    <Box style={{ width: 160, height: 3, background: '#FFC107', marginTop: 28, marginBottom: 28 }} />
+    <Text style={{ fontSize: 24, color: '#4A5568' }}>MindCare AI Companion · 案例 4 答辩</Text>
+    <Text style={{ fontSize: 17, color: '#4A5568', marginTop: 40, textAlign: 'center', lineHeight: 1.6 }}>
+      本系统为教学实践与技术验证 Demo，不具备心理诊断能力，不替代专业心理咨询。<br />
+      如遇紧急心理危机，请及时联系 12356 等专业热线或拨打 120 / 110。
+    </Text>
+  </Box>
+</Slide>
